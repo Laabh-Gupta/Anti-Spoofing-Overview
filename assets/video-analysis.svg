@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="486" viewBox="0 0 1200 486" role="img" aria-labelledby="title desc">
+  <title id="title">A 30-second video with different visual and speech results</title>
+  <desc id="desc">Illustrative example. Five frames of a sailboat at 3, 9, 15, 21 and 27 seconds show a weak AI signal. Speech from the same clip shows a strong AI signal. The two results are reported separately.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#78c4b4"/>
+      <stop offset=".65" stop-color="#f7ecb4"/>
+      <stop offset="1" stop-color="#ffc371"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#7bbbad"/>
+      <stop offset="1" stop-color="#37847c"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="154" height="112" rx="10"/>
+    </clipPath>
+    <g id="pine" fill="#173e37">
+      <path d="M0 0l-4 10h2l-5 8h3l-5 9H9l-5-9h3l-5-8h2Z"/>
+      <path d="M-1 23h2v9h-2z"/>
+    </g>
+    <g id="lake" clip-path="url(#frame)">
+      <path fill="url(#sky)" d="M0 0h154v73H0z"/>
+      <circle cx="104" cy="31" r="15" fill="#fff9d3"/>
+      <path d="M4 26h45m-15-6h28m62 3h18m-51 16h42" stroke="#fff7d1" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+      <path fill="#85ab93" d="M0 45 18 37 25 38 44 23 63 44 78 37 101 53 124 34 143 48 154 42V74H0Z"/>
+      <path fill="#f4efce" d="m29 35 15-12 12 13-11-6-3 3-3-2z"/>
+      <path fill="#457f71" d="m0 29 22 17 16 4 29 13 7-2 18-11 13 4 24-12 25-18v50H0z"/>
+      <path fill="#24594f" d="m0 42 19 11 12 2 32 14h17l33-10 13-1 28-22v37H0z"/>
+      <path fill="url(#water)" d="M0 69h154v45H0z"/>
+      <path fill="#fce7a1" d="M92 69h25l-9 4h6l-5 3h-8l-3-3h4zM99 79h11v2H99zM94 85h14v2H94zM102 92h10v1h-10z"/>
+      <path d="M-2 77h29m22-3h18m17 5h8m29 0h20m-126 7h24m8-2h19m4 7h13m35 6h40m-83 7h28m-98 0h44m2-6h14" fill="none" stroke="#b6e7c5" stroke-width="1.3" opacity=".58"/>
+      <path fill="#173e37" d="M0 61 47 71H0ZM154 58l-35 14h35Z"/>
+      <use xlink:href="#pine" transform="translate(4 26) scale(1.4)"/>
+      <use xlink:href="#pine" transform="translate(15 41) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(24 50) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(151 27) scale(1.4)"/>
+      <use xlink:href="#pine" transform="translate(140 45) scale(.82)"/>
+      <use xlink:href="#pine" transform="translate(133 54) scale(.55)"/>
+    </g>
+    <g id="sailboat">
+      <path d="M-24 1h14m-9 3h30" stroke="#dcf3d8" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M-12-3h26L9 2H-8Z" fill="#143831"/>
+      <path d="M0-3v-31" stroke="#143831" stroke-width="1.5"/>
+      <path d="M-1-32v27h-12Z" fill="#fffce8"/>
+      <path d="M2-25 13-5H2Z" fill="#ffd27d"/>
+      <path d="M0-34v5l-7-4Z" fill="#ff965c"/>
+    </g>
+  </defs>
+  <rect width="1200" height="486" rx="24" fill="#143831"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="69" cy="60" r="23" fill="#b6f5c5"/>
+    <path fill="#143831" d="M64 49 80 60 64 71Z"/>
+    <text x="112" y="73" font-size="40" font-weight="bold" fill="#fff9ed">A 30-second video</text>
+    <text x="1154" y="68" text-anchor="end" font-size="19" font-weight="bold" letter-spacing="2" fill="#b6d8cb">ILLUSTRATIVE EXAMPLE</text>
+    <path d="M46 106h1108" stroke="#42665d" stroke-width="1.5"/>
+    <g transform="translate(0 138)">
+      <g transform="translate(51)"><use xlink:href="#lake"/><use xlink:href="#sailboat" x="26" y="92"/></g>
+      <g transform="translate(219)"><use xlink:href="#lake"/><use xlink:href="#sailboat" x="51" y="91"/></g>
+      <g transform="translate(387)"><use xlink:href="#lake"/><use xlink:href="#sailboat" x="77" y="90"/></g>
+      <g transform="translate(555)"><use xlink:href="#lake"/><use xlink:href="#sailboat" x="103" y="89"/></g>
+      <g transform="translate(723)"><use xlink:href="#lake"/><use xlink:href="#sailboat" x="128" y="88"/></g>
+    </g>
+    <path d="M128 250v24m168-24v24m168-24v24m168-24v24m168-24v24" stroke="#87b8a2" stroke-width="2"/>
+    <path d="M128 311v136m168-136v136m168-136v136m168-136v136m168-136v136" stroke="#678e80" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <g fill="#fff9ed" font-size="24" text-anchor="middle">
+      <text x="128" y="301">3 s</text>
+      <text x="296" y="301">9 s</text>
+      <text x="464" y="301">15 s</text>
+      <text x="632" y="301">21 s</text>
+      <text x="800" y="301">27 s</text>
+    </g>
+    <path d="M51 292h43m68 0h100m68 0h96m76 0h92m76 0h92m76 0h39" stroke="#537970" stroke-width="2"/>
+    <path fill="none" stroke="#ffcf81" stroke-width="2.7" stroke-linecap="round" d="
+      M46 384v12M50 381v18M54 377v26M58 379v22M62 374v32M66 376v28M70 372v36M74 364v52M78 373v34M82 367v46M86 379v22M90 372v36M94 361v58M98 352v76
+      M102 328v124M106 361v58M110 366v48M114 375v30M118 374v32M122 358v64M126 367v46M130 361v58M134 378v24M138 381v18M142 384v12M146 385v10M150 379v22M154 374v32
+      M158 362v56M162 358v64M166 366v48M170 364v52M174 381v18M178 380v20M182 382v16M186 379v22M190 373v34M194 377v26M198 375v30M202 381v18M206 383v14M210 381v18
+      M214 382v16M218 372v36M222 375v30M226 368v44M230 372v36M234 374v32M238 362v56M242 368v44M246 357v66M250 366v48M254 370v40M258 360v60M262 365v50M266 329v122
+      M270 344v92M274 345v90M278 360v60M282 375v30M286 368v44M290 372v36M294 361v58M298 362v56M302 370v40M306 363v54M310 376v28M314 367v46M318 377v26M322 381v18
+      M326 384v12M330 386v8M334 387v6M338 387v6M342 388v4M346 387v6M350 387v6M354 385v10M358 384v12M362 374v32M366 370v40M370 370v40M374 369v42M378 379v22
+      M382 370v40M386 366v48M390 353v74M394 343v94M398 365v50M402 353v74M406 368v44M410 350v80M414 344v92M418 352v76M422 341v98M426 367v46M430 351v78M434 359v62
+      M438 365v50M442 367v46M446 380v20M450 371v38M454 371v38M458 358v64M462 361v58M466 378v24M470 383v14M474 385v10M478 380v20M482 372v36M486 370v40M490 368v44
+      M494 383v14M498 384v12M502 387v6M506 387v6M510 388v4M514 387v6M518 387v6M522 386v8M526 385v10M530 380v20M534 377v26M538 366v48M542 375v30M546 369v42
+      M550 370v40M554 365v50M558 345v90M562 360v60M566 356v68M570 375v30M574 379v22M578 380v20M582 380v20M586 361v58M590 363v54M594 352v76M598 356v68M602 371v38
+      M606 372v36M610 380v20M614 377v26M618 378v24M622 377v26M626 368v44M630 375v30M634 371v38M638 380v20M642 382v16M646 384v12M650 386v8M654 385v10M658 385v10
+      M662 383v14M666 381v18M670 380v20M674 364v52M678 365v50M682 346v88M686 356v68M690 361v58M694 349v82M698 361v58M702 336v108M706 351v78M710 350v80M714 352v76
+      M718 365v50M722 341v98M726 356v68M730 349v82M734 362v56M738 373v34M742 366v48M746 372v36M750 358v64M754 371v38M758 380v20M762 384v12M766 387v6M770 385v10
+      M774 383v14M778 375v30M782 366v48M786 371v38M790 352v76M794 365v50M798 352v76M802 359v62M806 367v46M810 363v54M814 377v26M818 369v42M822 376v28M826 378v24
+      M830 378v24M834 383v14M838 377v26M842 380v20M846 376v28M850 378v24M854 382v16M858 383v14M862 386v8M866 386v8M870 387v6M874 387v6M878 387v6M882 388v4"/>
+    <g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#b6f5c5" transform="translate(927 156)">
+        <rect x="1" y="4" width="24" height="19" rx="3"/>
+        <path d="m2 20 8-8 6 6 4-4 5 5"/>
+        <circle cx="18.5" cy="9" r="1" fill="#b6f5c5"/>
+      </g>
+      <g stroke="#ffcf81" transform="translate(927 351)">
+        <rect x="8" width="10" height="17" rx="5"/>
+        <path d="M3 13a10 10 0 0 0 20 0M13 23v5m-5 0h10"/>
+      </g>
+    </g>
+    <g font-weight="bold" font-size="20" letter-spacing="2">
+      <text x="966" y="178" fill="#b6f5c5">FRAMES</text>
+      <text x="966" y="374" fill="#ffcf81">SPEECH</text>
+    </g>
+    <g font-size="29" font-weight="bold" fill="#fff9ed">
+      <text x="926" y="224">Weak AI signal</text>
+      <text x="926" y="420">Strong AI signal</text>
+    </g>
+  </g>
+</svg>
