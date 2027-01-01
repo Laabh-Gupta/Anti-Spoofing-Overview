@@ -1,6 +1,6 @@
 ![Trace · Anti-spoofing. A face drawn in fingerprint lines becomes a sound wave.](assets/trace.png)
 
-**[Try Trace ↗](https://anti-spoofing.netlify.app/)** · [Video example](#one-video-two-results) · [What it checks](#what-trace-checks) · [Voice study](#when-a-recording-fools-the-detector)
+**[Try Trace ↗](https://anti-spoofing.argulab-studio.workers.dev/)** · [Video example](#one-video-two-results) · [What it checks](#what-trace-checks) · [Voice study](#when-a-recording-fools-the-detector)
 
 A travel video can show a real sailboat crossing a lake while a synthetic voice tells the story. How would you tell which part was generated?
 
@@ -23,7 +23,7 @@ Trace checks individual frames. It can miss brief edits between samples and chan
 | **Text** | Sections of English prose pasted directly or read from TXT, DOCX or PDF files | Use at least 50 words for a verdict. PDF pages need selectable text. |
 | **Video** | Up to five frames and a separate speech track in an MP4, MOV or WebM clip | Clips can be up to 60 seconds long. Silent clips have no speech result. |
 
-[Open Trace](https://anti-spoofing.netlify.app/) and upload a file up to 12 MB, paste a passage or enter a public HTTPS link. On a page with several kinds of media, choose which one to check. Select **Analyze content**.
+[Open Trace](https://anti-spoofing.argulab-studio.workers.dev/) and upload a file up to 12 MB, paste a passage or enter a public HTTPS link. On a page with several kinds of media, choose which one to check. Select **Analyze content**.
 
 > [!NOTE]
 > The demo sends your submission to a hosted service on Hugging Face. Use only material you can share publicly. Keep private recordings, confidential documents and signed links out of the demo.
